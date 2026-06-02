@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проєкти — БудМайстер</title>
+  <meta name="description" content="Портфоліо реалізованих проєктів БудМайстер: житлові будинки, ремонти, комерційні об'єкти.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏗️</text></svg>">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo"><span class="logo-mark">🏗️</span>Буд<span>Майстер</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="poslugy.html">Послуги</a></li>
+          <li><a href="proekty.html">Проєкти</a></li>
+          <li><a href="pro-nas.html">Про нас</a></li>
+          <li><a href="kontakty.html">Контакти</a></li>
+          <li class="nav-cta"><a href="kontakty.html" class="btn btn-primary">Замовити дзвінок</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Наші проєкти</h1>
+      <div class="breadcrumbs"><a href="index.html">Головна</a> / Проєкти</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Портфоліо</div>
+        <h2>Реалізовані об'єкти</h2>
+        <p>Понад 250 завершених проєктів. Оберіть категорію, щоб переглянути роботи.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Усі</button>
+        <button class="filter-btn" data-filter="house">Будинки</button>
+        <button class="filter-btn" data-filter="repair">Ремонт</button>
+        <button class="filter-btn" data-filter="commercial">Комерція</button>
+      </div>
+
+      <div class="gallery">
+        <div class="project" data-category="house"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=80" alt="Котедж у Брюховичах"><div class="overlay"><span class="tag">Будинок</span><h3>Котедж 180 м², Брюховичі</h3></div></div>
+        <div class="project" data-category="repair"><img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=80" alt="Ремонт квартири"><div class="overlay"><span class="tag">Ремонт</span><h3>Квартира 75 м², ЖК «Авалон»</h3></div></div>
+        <div class="project" data-category="commercial"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Офісний центр"><div class="overlay"><span class="tag">Комерція</span><h3>Офісний центр, 2 поверхи</h3></div></div>
+        <div class="project" data-category="house"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" alt="Сучасний будинок"><div class="overlay"><span class="tag">Будинок</span><h3>Будинок 220 м², Сокільники</h3></div></div>
+        <div class="project" data-category="repair"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Ремонт кухні"><div class="overlay"><span class="tag">Ремонт</span><h3>Кухня-студія, вул. Сихівська</h3></div></div>
+        <div class="project" data-category="commercial"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Магазин"><div class="overlay"><span class="tag">Комерція</span><h3>Торговий простір 300 м²</h3></div></div>
+        <div class="project" data-category="house"><img src="https://images.unsplash.com/photo-1599809275671-b5942cabc7a2?auto=format&fit=crop&w=800&q=80" alt="Будинок з басейном"><div class="overlay"><span class="tag">Будинок</span><h3>Будинок з басейном, Винники</h3></div></div>
+        <div class="project" data-category="repair"><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=800&q=80" alt="Вітальня"><div class="overlay"><span class="tag">Ремонт</span><h3>Вітальня, ЖК «Парус»</h3></div></div>
+        <div class="project" data-category="commercial"><img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=800&q=80" alt="Склад"><div class="overlay"><span class="tag">Комерція</span><h3>Складський комплекс 800 м²</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Хочете такий самий результат?</h2>
+        <p>Ваш проєкт може стати наступним у цьому портфоліо.</p>
+        <a href="kontakty.html" class="btn btn-dark">Обговорити проєкт</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo"><span class="logo-mark">🏗️</span>Буд<span>Майстер</span></a>
+          <p>Будівельна компанія повного циклу. Будуємо якісно, вчасно та з гарантією.</p>
+          <div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">✈</a><a href="#">▶</a></div>
+        </div>
+        <div><h4>Навігація</h4><ul><li><a href="index.html">Головна</a></li><li><a href="poslugy.html">Послуги</a></li><li><a href="proekty.html">Проєкти</a></li><li><a href="pro-nas.html">Про нас</a></li><li><a href="kontakty.html">Контакти</a></li></ul></div>
+        <div><h4>Послуги</h4><ul><li><a href="poslugy.html">Будинки під ключ</a></li><li><a href="poslugy.html">Ремонт</a></li><li><a href="poslugy.html">Проєктування</a></li><li><a href="poslugy.html">Реконструкція</a></li></ul></div>
+        <div><h4>Контакти</h4><ul><li>📍 м. Львів, вул. Будівельників, 12</li><li>📞 <a href="tel:+380671234567">+38 (067) 123-45-67</a></li><li>✉️ <a href="mailto:info@budmaister.ua">info@budmaister.ua</a></li><li>🕘 Пн–Сб: 09:00 – 18:00</li></ul></div>
+      </div>
+      <div class="footer-bottom">© <span id="year">2026</span> БудМайстер. Усі права захищені.</div>
+    </div>
+  </footer>
+
+  <button id="to-top" aria-label="Нагору" style="position:fixed;right:24px;bottom:24px;width:50px;height:50px;border-radius:50%;background:var(--orange);color:#fff;border:none;font-size:22px;cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:99;">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
